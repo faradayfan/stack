@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/faradayfan/stack/compare/v0.1.5...v0.1.6) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update go toolchain to v1.27.5 ([ac8c473](https://github.com/faradayfan/stack/commit/ac8c47377ce39d8d3803ac017176374322d78ced))
+
 ## [0.1.5](https://github.com/faradayfan/stack/compare/v0.1.4...v0.1.5) (2026-11-21)
 
 
